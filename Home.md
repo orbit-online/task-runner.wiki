@@ -1,1 +1,1 @@
-[Releasing packages to NPM](../Releasing-packages-to-NPM)
+[Releasing packages to NPM](./Releasing-packages-to-NPM)
