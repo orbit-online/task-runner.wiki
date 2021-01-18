@@ -1,5 +1,3 @@
-# Release
-
 To release a package use the `release.sh` script located in the `scripts/` directory.
 For actually releasing a package to NPM we rely on Github Actions workflow, to do so based on tagging commits in a certain way, which `scripts/release.sh` helps to achieve.
 
