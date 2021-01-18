@@ -5,7 +5,7 @@ For actually releasing a package to NPM we rely on Github Actions workflow, to d
 
 - [npm-pubilsh-create-task-runner.yml](https://github.com/orbit-online/task-runner/blob/main/.github/workflows/npm-pubilsh-create-task-runner.yml)
 - [npm-pubilsh-task-runner.yml](https://github.com/orbit-online/task-runner/blob/main/.github/workflows/npm-pubilsh-task-runner.yml)
-ate
+
 The goal for the release script is you shouldn't worry to much on the _how_ but on the _what_ to release, based on the state of the project.
 We follow the semver versioning concept which dictates to use patch releases for critical bugfix only releases, minor releases for additional features + minor bugfixes, major releases for breaking changes.
 
