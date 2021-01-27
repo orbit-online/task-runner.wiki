@@ -7,7 +7,7 @@ For actually releasing a package to NPM we rely on Github Actions workflow, to d
 The goal for the release script is you shouldn't worry to much on the _how_ but on the _what_ to release, based on the state of the project.
 We follow the semver versioning concept which dictates to use patch releases for critical bugfix only releases, minor releases for additional features + minor bugfixes, major releases for breaking changes.
 
-The release tool simply updates the `VERSION` file of the package passed to the `scripts/release.sh` tool, create a release commit, and tagging the commit that fits the Github Actions `npm-publish-PACKAGE.yml` workflows setup.
+The release tool simply updates the `VERSION` file of the package passed to the `package-version` tool, create a release commit, and tagging the commit that fits the Github Actions `npm-publish-PACKAGE.yml` workflows setup.
 
 NB! Don't forget to push the both the commits to the branch along with the tags after using the `package-version` tool.
 
